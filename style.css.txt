@@ -1,0 +1,72 @@
+:root {
+  --accent: #FFD700; /* ذهبي */
+  --text: #FFD700;
+  --bg: #000000; /* خلفية سوداء */
+  --btn-bg: #0000FF; /* أزرق للقائمة */
+  --hover-bg: #FF2D55; /* أحمر عند المرور */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  padding: 28px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+  text-align: center;
+}
+
+h1 {
+  margin: 10px 0;
+  font-size: 32px;
+  color: var(--accent);
+}
+
+p {
+  margin: 6px 0 20px;
+  font-size: 15px;
+  color: #aaa;
+}
+
+.links {
+  display: grid;
+  gap: 14px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--btn-bg);
+  padding: 14px 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: bold;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btn:hover {
+  background-color: var(--hover-bg);
+  transform: scale(1.03);
+}
+
+.btn img {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+}

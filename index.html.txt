@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NERZO | روابط</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>NERZO</h1>
+    <p>كل الروابط الرسمية في صفحة واحدة</p>
+    <div class="links">
+      <a class="btn" href="https://www.youtube.com/@Nerzo-u7w" target="_blank">
+        <img src="images/youtube.svg" alt="YouTube"> يوتيوب
+      </a>
+      <a class="btn" href="https://www.tiktok.com/@_nerzom_" target="_blank">
+        <img src="images/tiktok.svg" alt="TikTok"> تيك توك
+      </a>
+      <a class="btn" href="https://discord.gg/qBsdX5BBGt" target="_blank">
+        <img src="images/discord.svg" alt="Discord"> ديسكورد
+      </a>
+      <a class="btn" href="https://www.roblox.com/users/8701213333/profile" target="_blank">
+        <img src="images/roblox.svg" alt="Roblox"> روبلوكس
+      </a>
+      <a class="btn" href="https://www.facebook.com/HerzoLite" target="_blank">
+        <img src="images/facebook.svg" alt="Facebook"> فيسبوك
+      </a>
+      <a class="btn" href="https://www.instagram.com/_nerzo_yt/" target="_blank">
+        <img src="images/instagram.svg" alt="Instagram"> إنستغرام
+      </a>
+    </div>
+  </div>
+</body>
+</html>
